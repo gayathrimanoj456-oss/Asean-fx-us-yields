@@ -105,6 +105,6 @@ Estimated change in USD/local-currency (percent, next day) for a +1 percentage p
 
 ## Author
 
-[Your name] · MSc Economics (International Business Economics and Finance), GIPE · [LinkedIn link]
+Gayathri M Mohan · MSc Economics (International Business Economics and Finance), GIPE · linkedin.com/in/gayathri-m-mohan
 
 *Built only from public data. This is an exploratory analysis, not investment advice.*
